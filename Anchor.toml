@@ -1,0 +1,21 @@
+[toolchain]
+anchor_version = "0.26.0"
+
+[features]
+seeds = false
+skip-lint = false
+[programs.localnet]
+contextx = "G6xPudzNNM8CwfLHC9ByzrF67LcwyiRe4t9vHg34eqpR"
+contextx_demo = "Fg6PaFpoGXkYsidMpWTK6W2BeZ7FEfcYkg476zPFsLnS"
+graph_demo = "Fg6PaFpoGXkYsidMpWTK6W2BeZ7FEfcYkg476zPFsLnW"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "Localnet"
+wallet = "admin.json"
+
+[scripts]
+#test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
+test = "cargo test"

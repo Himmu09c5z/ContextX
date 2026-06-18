@@ -1,0 +1,23 @@
+[package]
+name = "contextx-demo"
+version = "0.1.0"
+description = "Created with Anchor"
+edition = "2021"
+license = "GPL-3.0-only"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "contextx_demo"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+
+[dependencies]
+anchor-lang = "0.26.0"
+anchor-spl = "0.26.0"
+contextx = { path = "../contextx" , features = ["cpi"]}
+clockwork-sdk = { git = "https://github.com/genesysgo/clockwork.git", branch = "sdrive"}
